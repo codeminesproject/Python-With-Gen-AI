@@ -1,7 +1,7 @@
 
 # check number is even or odd
 
-num = 13
+num = 11
 
 if num%2==0:
     print(f"{num} is even")
