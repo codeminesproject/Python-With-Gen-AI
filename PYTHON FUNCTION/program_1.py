@@ -22,6 +22,11 @@ def function_name():
     logic
 
 def is a keyword used to define function
+
+Category of functions:
+1. Zero Parameterised Function
+2. Parameterised Function
+3. Function with return statement
 """
 
 def multiplication():
